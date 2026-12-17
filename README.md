@@ -131,7 +131,7 @@ Third-year B.Tech student in AI & Data Science at MMCOE, Pune. I build things, b
 
 <table width="100%">
 <tr>
-<td width="100%" valign="top">
+<td align="center" width="100%">
 
 ```javascript
 const ghostKing = {
