@@ -125,11 +125,13 @@ Third-year B.Tech student in AI & Data Science at MMCOE, Pune. I build things, b
 
 **Mission:** *Curiosity in. Code out. Smiles everywhere.* I follow curiosity wherever it leads, then turn what I learn into code. I build, break and rebuild systems until I truly understand them, and I use that understanding to make things that help people - tools that save someone's time, ease someone's day, or simply make them smile. If the people around me are happier, the code did its job.
 
+☕ [Buy me a coffee](https://buymeacoffee.com/ghostking)
+
 ### About Me
 
 <table width="100%">
 <tr>
-<td width="54%" valign="top">
+<td width="100%" valign="top">
 
 ```javascript
 const ghostKing = {
@@ -208,8 +210,6 @@ const ghostKing = {
 </td>
 </tr>
 </table>
-
-☕ [Buy me a coffee](https://buymeacoffee.com/ghostking)
 
 </details>
 <p align="center">
