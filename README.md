@@ -129,11 +129,57 @@ Third-year B.Tech student in AI & Data Science at MMCOE, Pune. I build things, b
 
 ### About Me
 
-\<div align="center"> \<table width="100%"> \<tr> \<td align="center">
+<div align="center">
 
-\<pre align="left" style="display: inline-block; text-align: left; width: 100%;">  const ghostKing = {   name: "Pruthviraj Sabale",   alias: "Ghost King",   role: "AI & Data Science Undergraduate",   college: "MMCOE, SPPU",   location: "Pune, India",    focus: [     "Artificial Intelligence & Machine Learning",     "Cybersecurity & Network Intelligence",     "Infrastructure & Distributed Systems"   ],    building: [     "TaskForge — AI-Driven Cyber Defense Framework",     "Network Packet Analyzer — Real-Time Traffic Analysis",     "Hardware Inventory Tracker — Infrastructure Management",     "AI-Based Server Log Anomaly Detector",     "QuantaNet — Distributed Computing Network"   ],    leadership: [     "Vice President — Cybersecurity Club",     "Tech Team Member — ACM Student Chapter",     "Event Manager — MicDrop Club"   ],    learning: [     "Network Security & Ethical Hacking",     "Cloud Infrastructure & DevOps",     "Linux & Server Administration",     "Machine Learning & Computer Vision",     "Distributed Computing"   ],    stack: {     languages: ["Python", "SQL", "C", "C++", "JavaScript"],     infrastructure: ["Linux", "Ubuntu", "CentOS", "Windows Server", "Bash"],     networking: ["TCP/IP", "DNS", "DHCP", "LAN/WAN", "Scapy", "Wireshark"],     cloud: ["Microsoft Azure", "Google Cloud Run", "FastAPI"],     ai_data: ["NumPy", "Pandas", "Scikit-learn", "YOLOv8", "EasyOCR"],     databases: ["SQLite", "SQL"]   },    certifications: [     "Google IT Support Professional",     "Cisco Networking Essentials",     "NPTEL — Data Structures & Algorithms",     "CompTIA A+ — Pursuing",     "Microsoft Azure AZ-900 — In Progress"   ],    philosophy: "Curiosity in. Code out. Smiles everywhere." };  \</pre>
+<table>
+<tr>
+<td>
 
-\</td> \</tr> \</table> \</div>
+```javascript
+const ghostKing = {
+  name: "Pruthviraj Sabale",
+  alias: "Ghost King",
+  role: "AI & Data Science Undergraduate",
+  college: "MMCOE, SPPU",
+  location: "Pune, India",
+
+  focus: [
+    "Artificial Intelligence & Machine Learning",
+    "Cybersecurity & Network Intelligence",
+    "Infrastructure & Distributed Systems"
+  ],
+
+  building: [
+    "TaskForge — AI-Driven Cyber Defense Framework",
+    "Network Packet Analyzer — Real-Time Traffic Analysis",
+    "Hardware Inventory Tracker",
+    "AI-Based Server Log Anomaly Detector",
+    "QuantaNet — Distributed Computing Network"
+  ],
+
+  leadership: [
+    "VP — Cybersecurity Club",
+    "Tech Team — ACM Student Chapter",
+    "Event Manager — MicDrop Club"
+  ],
+
+  stack: {
+    languages: ["Python", "SQL", "C", "C++", "JavaScript"],
+    infrastructure: ["Linux", "Ubuntu", "CentOS", "Windows Server"],
+    networking: ["TCP/IP", "DNS", "DHCP", "LAN/WAN", "Scapy"],
+    cloud: ["Azure", "Google Cloud Run", "FastAPI"],
+    ai: ["NumPy", "Pandas", "Scikit-learn", "YOLOv8", "EasyOCR"]
+  },
+
+  philosophy: "Curiosity in. Code out. Smiles everywhere."
+};
+```
+
+</td>
+</tr>
+</table>
+
+</div>
 
 </details>
 <p align="center">
