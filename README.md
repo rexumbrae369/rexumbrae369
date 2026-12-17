@@ -40,7 +40,7 @@ timeline
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/leadership.svg"><img src="assets/light/leadership.svg" width="100%" alt="Leadership: Vice President of the Cybersecurity Club, Tech Team Member of the ACM Student Chapter, Event Manager of the MicDrop Club, all at MMCOE, Pune."></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/certifications.svg"><img src="assets/light/certifications.svg" alt="Certifications: CompTIA A+ (pursuing), Microsoft Azure AZ-900 (in progress), Google IT Support Professional Certificate, Cisco Networking Essentials, NPTEL Data Structures and Algorithms."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/certifications.svg"><img src="assets/light/certifications.svg" width="100%" alt="Certifications: CompTIA A+ (pursuing), Microsoft Azure AZ-900 (in progress), Google IT Support Professional Certificate, Cisco Networking Essentials, NPTEL Data Structures and Algorithms."></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/strengths.svg"><img src="assets/light/strengths.svg" width="100%" alt="Strengths: detail-oriented, fast learner, leadership and event coordination, communication and teamwork, problem-solving under pressure, adaptable to shift-based work."></picture></p>
 
