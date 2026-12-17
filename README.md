@@ -46,6 +46,9 @@ timeline
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/mission.svg"><img src="assets/light/mission.svg" width="100%" alt="Mission: I turn curiosity into code. Curiosity in. Code out. Smiles everywhere."></picture></p>
 
+<img src="assets/chart.svg" alt="Ghost King — rexumbrae369" width="100%"/>
+<p align="center"><sub>The Dream Chart</sub></p>
+
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/retro-lab.svg"><img src="assets/light/retro-lab.svg" width="100%" alt="Retro lab: the machines and pixels that got me here."></picture></p>
 
 <table>
