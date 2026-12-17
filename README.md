@@ -97,3 +97,6 @@ Third-year B.Tech student in AI & Data Science at MMCOE, Pune. I build things, b
 ☕ [Buy me a coffee](https://buymeacoffee.com/ghostking)
 
 </details>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/PYTHON01100100/PYTHON01100100/main/assets/parade.webp" width="300px" alt="Parade"/>
+</p>
