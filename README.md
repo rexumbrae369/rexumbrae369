@@ -1,0 +1,99 @@
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg"><img src="assets/light/hero.svg" width="100%" alt="Ghost King, aka Pruthviraj Sabale: AI and Data Science, Cybersecurity, Infrastructure. Third-year B.Tech student at MMCOE, Pune. Animated portrait decoding from ASCII into a photo, next to a typed whoami and about section."></picture></p>
+
+<p align="center"><img src="assets/img/chibi-hop.gif" width="440" alt="Five tiny chibi characters hopping in a wave"></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/education.svg"><img src="assets/light/education.svg" width="100%" alt="Education: B.Tech in Artificial Intelligence and Data Science at MMCOE (SPPU), Pune, 2024 to 2028, currently in 3rd year."></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/skills.svg"><img src="assets/light/skills.svg" width="100%" alt="Skills: server hardware; networking (TCP/IP, DNS, DHCP); Linux, Windows Server and bash; Azure fundamentals and Google Cloud Run; Python, SQL, C/C++ and Node.js; cybersecurity principles; ML fundamentals with pandas, numpy, scikit-learn, YOLOv8 and EasyOCR."></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg"><img src="assets/light/projects.svg" width="100%" alt="Projects: Network Packet Analyzer (Python, Scapy, Wireshark), Hardware Inventory Tracker (Python, CLI, SQLite), AI-Based Server Log Anomaly Detector (Python, scikit-learn, pandas)."></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/neural-map.svg"><img src="assets/light/neural-map.svg" width="100%" alt="Neural web of projects from 2024 to 2026 (DDoS Detection, Sono Lumos Smart Cane, EduSense+, TaskForge, Indian InSite, QuantaNet) connected to the technology stack and domains they use. A text timeline is in the collapsed section at the bottom."></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/leadership.svg"><img src="assets/light/leadership.svg" width="100%" alt="Leadership: Vice President of the Cybersecurity Club, Tech Team Member of the ACM Student Chapter, Event Manager of the MicDrop Club, all at MMCOE, Pune."></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/certifications.svg"><img src="assets/light/certifications.svg" width="100%" alt="Certifications: CompTIA A+ (pursuing), Microsoft Azure AZ-900 (in progress), Google IT Support Professional Certificate, Cisco Networking Essentials, NPTEL Data Structures and Algorithms."></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/strengths.svg"><img src="assets/light/strengths.svg" width="100%" alt="Strengths: detail-oriented, fast learner, leadership and event coordination, communication and teamwork, problem-solving under pressure, adaptable to shift-based work."></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/mission.svg"><img src="assets/light/mission.svg" width="100%" alt="Mission: I turn curiosity into code. Curiosity in. Code out. Smiles everywhere."></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/retro-lab.svg"><img src="assets/light/retro-lab.svg" width="100%" alt="Retro lab: the machines and pixels that got me here."></picture></p>
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="assets/img/retro-ibm-pc.jpg" width="100%" alt="An IBM PC with a green-screen monitor, two floppy drives and a keyboard"><br><sub>IBM PC · where it all started</sub></td>
+    <td width="50%" align="center"><img src="assets/img/retro-desk.jpg" width="100%" alt="A cluttered 90s desk with a beige PC running Doom, game consoles and cartridges"><br><sub>Doom on a 486, consoles everywhere</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="assets/img/pixel-city.gif" width="100%" alt="Animated pixel art of a rainy cyberpunk street at night"><br><sub>Rainy cyberpunk street · pixel art by kirokaze</sub></td>
+    <td width="50%" align="center"><img src="assets/img/pixel-room.gif" width="100%" alt="Animated pixel art of a game-dev bedroom with a retro console and a figure at a desk"><br><sub>The dream setup, in pixels</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="assets/img/penguin-laptop.gif" width="100%" alt="Animated penguin typing frantically on a laptop"></td>
+    <td width="34%" align="center"><img src="assets/img/desk-illustration.gif" width="100%" alt="Animated illustration of a messy desk with laptops, coffee and sketches"></td>
+    <td width="33%" align="center"><img src="assets/img/hacker-girl.gif" width="100%" alt="Animated illustration of a person in a pink beanie hunched over a sticker-covered laptop"></td>
+  </tr>
+</table>
+
+<p align="center"><sub>Art and photos belong to their original creators and are shown here as inspiration.</sub></p>
+
+<p align="center"><a href="https://buymeacoffee.com/ghostking"><img src="assets/support.svg" width="320" alt="Buy me a coffee at buymeacoffee.com/ghostking"></a></p>
+
+<!-- Add your own links here, for example:
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-ID">LinkedIn</a> · <a href="mailto:YOU@example.com">Email</a>
+</p>
+-->
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"><img src="assets/light/footer.svg" width="100%" alt="Terminal prompt: thanks for stopping by."></picture></p>
+
+<details>
+<summary>About / text version</summary>
+
+### Ghost King, aka Pruthviraj Sabale
+*AI & Data Science · Cybersecurity · Infrastructure*
+
+Third-year B.Tech student in AI & Data Science at MMCOE, Pune. I build things, break things to understand them, and lead people while doing it. VP of the Cybersecurity Club, ACM Tech Team member and Event Manager. Looking for opportunities where infrastructure, security and smart systems meet.
+
+**Education:** B.Tech in Artificial Intelligence & Data Science, MMCOE (SPPU), Pune, 2024-2028 (currently 3rd year).
+
+**Skills**
+- **Hardware:** server components, HDD, SSD, NIC, RAM, PSU, cabling
+- **Network:** TCP/IP, DNS, DHCP, LAN/WAN, switch & router basics
+- **OS / CLI:** Linux (Ubuntu/CentOS), Windows Server, bash scripting
+- **Cloud:** Azure Fundamentals (AZ-900), Google Cloud Run, cloud infra
+- **Code:** Python, SQL, C/C++, Node.js
+- **Security:** cybersecurity principles, access controls, data protection
+- **Data & AI:** ML fundamentals, pandas, numpy, scikit-learn, YOLOv8, EasyOCR
+
+**Projects**
+- **Network Packet Analyzer** (Python, Scapy, Wireshark): real-time packet capture tool to analyze TCP/IP traffic and diagnose network anomalies.
+- **Hardware Inventory Tracker** (Python, CLI, SQLite): CLI asset-management tool to log, track and report computer component inventory.
+- **AI-Based Server Log Anomaly Detector** (Python, scikit-learn, pandas): ML classification to identify unusual patterns in server logs for datacenter monitoring and uptime.
+
+**Project timeline**
+- **2024:** DDoS Detection System (cybersecurity & networking): real-time DDoS detector using Node.js and Google Cloud Run with live traffic logs.
+- **2024:** Sono Lumos Smart Cane (applied AI & embedded systems): AI-powered assistive cane using YOLOv8, EasyOCR and Raspberry Pi with FastAPI.
+- **2025:** EduSense+ (learning analytics & human-centric AI): emotion-based learning tool tracking engagement and confusion in hybrid classrooms.
+- **2025, ongoing:** TaskForge (AI-driven cyber defense / network intelligence): AI framework for network anomaly detection and automated cyber defense.
+- **2026, planned:** Indian InSite (socio-analytical platform / India-centric systems): AI platform for public data analytics and governance insights.
+- **2026, planned:** QuantaNet (distributed compute systems): decentralized GPU/CPU sharing network for secure, token-based distributed computing.
+
+**Leadership**
+- **Vice President, Cybersecurity Club** (MMCOE, Pune, 2025-present): led workshops on ethical hacking and network security; coordinated inter-college cybersecurity competitions.
+- **Tech Team Member, ACM Student Chapter** (MMCOE, Pune, 2024-present): built infrastructure for hackathons and club events; collaborated on cross-functional problem solving.
+- **Event Manager, MicDrop Club** (MMCOE, Pune, 2024-present): planned and ran college events, logistics and timelines; coordinated stakeholders under real-time pressure.
+
+**Certifications:** CompTIA A+ (pursuing) · Microsoft Azure AZ-900 (in progress) · Google IT Support Professional Certificate · Cisco Networking Essentials · NPTEL Data Structures & Algorithms
+
+**Strengths:** detail-oriented & process-driven · fast learner in tech environments · leadership & event coordination · strong communication & teamwork · problem-solving under pressure · adaptable to shift-based work
+
+**Mission:** *Curiosity in. Code out. Smiles everywhere.* I follow curiosity wherever it leads, then turn what I learn into code. I build, break and rebuild systems until I truly understand them, and I use that understanding to make things that help people - tools that save someone's time, ease someone's day, or simply make them smile. If the people around me are happier, the code did its job.
+
+☕ [Buy me a coffee](https://buymeacoffee.com/ghostking)
+
+</details>
