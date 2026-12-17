@@ -125,6 +125,90 @@ Third-year B.Tech student in AI & Data Science at MMCOE, Pune. I build things, b
 
 **Mission:** *Curiosity in. Code out. Smiles everywhere.* I follow curiosity wherever it leads, then turn what I learn into code. I build, break and rebuild systems until I truly understand them, and I use that understanding to make things that help people - tools that save someone's time, ease someone's day, or simply make them smile. If the people around me are happier, the code did its job.
 
+### About Me
+
+<table width="100%">
+<tr>
+<td width="54%" valign="top">
+
+```javascript
+const ghostKing = {
+  name: "Pruthviraj Sabale",
+  alias: "Ghost King",
+  role: "AI & Data Science Undergraduate",
+  college: "MMCOE, SPPU",
+  location: "Pune, India",
+
+  focus: [
+    "Artificial Intelligence & Machine Learning",
+    "Cybersecurity & Network Intelligence",
+    "Infrastructure & Distributed Systems"
+  ],
+
+  building: [
+    "TaskForge — AI-Driven Cyber Defense Framework",
+    "Network Packet Analyzer — Real-Time Traffic Analysis",
+    "Hardware Inventory Tracker — Infrastructure Management",
+    "AI-Based Server Log Anomaly Detector",
+    "QuantaNet — Distributed Computing Network"
+  ],
+
+  leadership: [
+    "Vice President — Cybersecurity Club",
+    "Tech Team Member — ACM Student Chapter",
+    "Event Manager — MicDrop Club"
+  ],
+
+  learning: [
+    "Network Security & Ethical Hacking",
+    "Cloud Infrastructure & DevOps",
+    "Linux & Server Administration",
+    "Machine Learning & Computer Vision",
+    "Distributed Computing"
+  ],
+
+  stack: {
+    languages: [
+      "Python", "SQL", "C", "C++", "JavaScript"
+    ],
+    infrastructure: [
+      "Linux", "Ubuntu", "CentOS",
+      "Windows Server", "Bash"
+    ],
+    networking: [
+      "TCP/IP", "DNS", "DHCP",
+      "LAN/WAN", "Scapy", "Wireshark"
+    ],
+    cloud: [
+      "Microsoft Azure", "Google Cloud Run",
+      "FastAPI"
+    ],
+    ai_data: [
+      "NumPy", "Pandas", "Scikit-learn",
+      "YOLOv8", "EasyOCR"
+    ],
+    databases: [
+      "SQLite", "SQL"
+    ]
+  },
+
+  certifications: [
+    "Google IT Support Professional",
+    "Cisco Networking Essentials",
+    "NPTEL — Data Structures & Algorithms",
+    "CompTIA A+ — Pursuing",
+    "Microsoft Azure AZ-900 — In Progress"
+  ],
+
+  philosophy:
+    "Curiosity in. Code out. Smiles everywhere."
+};
+```
+
+</td>
+</tr>
+</table>
+
 ☕ [Buy me a coffee](https://buymeacoffee.com/ghostking)
 
 </details>
