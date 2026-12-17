@@ -8,7 +8,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg"><img src="assets/light/projects.svg" width="100%" alt="Projects: Network Packet Analyzer (Python, Scapy, Wireshark), Hardware Inventory Tracker (Python, CLI, SQLite), AI-Based Server Log Anomaly Detector (Python, scikit-learn, pandas)."></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/neural-map.svg"><img src="assets/light/neural-map.svg" width="100%" alt="Neural web of projects from 2024 to 2026 (DDoS Detection, Sono Lumos Smart Cane, EduSense+, TaskForge, Indian InSite, QuantaNet) connected to the technology stack and domains they use. A text timeline is in the collapsed section at the bottom."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/neural-map.svg"><img src="assets/light/neural.svg" width="100%" alt="Neural web of projects from 2024 to 2026 (DDoS Detection, Sono Lumos Smart Cane, EduSense+, TaskForge, Indian InSite, QuantaNet) connected to the technology stack and domains they use. A text timeline is in the collapsed section at the bottom."></picture></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/13-timeline.svg">
