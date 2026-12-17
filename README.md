@@ -10,6 +10,34 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/neural-map.svg"><img src="assets/light/neural-map.svg" width="100%" alt="Neural web of projects from 2024 to 2026 (DDoS Detection, Sono Lumos Smart Cane, EduSense+, TaskForge, Indian InSite, QuantaNet) connected to the technology stack and domains they use. A text timeline is in the collapsed section at the bottom."></picture></p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/13-timeline.svg">
+  <img src="assets/time.svg" width="100%" alt="Timeline: project history from 2024 to 2026">
+</picture>
+
+```mermaid
+timeline
+  title  System Architecture Evolution and Blueprint
+
+2024 : DDoS Detection System — Cybersecurity & Networking
+        : Real-time DDoS detector using Node.js and Google Cloud Run with live traffic logs.
+
+2024 : Sono Lumos Smart Cane — Applied AI & Embedded Systems
+        : AI-powered assistive cane using YOLOv8, EasyOCR, and Raspberry Pi with FastAPI.
+
+2025 : EduSense+ — Learning Analytics & Human-Centric AI
+        : Emotion-based learning tool tracking engagement and confusion in hybrid classrooms.
+
+2025 (Ongoing): TaskForge — AI-Driven Cyber Defense / Network Intelligence
+        : AI framework for network anomaly detection and automated cyber defense.
+
+2026 (Planned): Indian InSite — Socio-Analytical Platform / India-Centric Systems
+        : AI platform for public data analytics and governance insights.
+
+2026 (Planned): QuantaNet — Distributed Compute Systems
+        : Decentralized GPU/CPU sharing network for secure, token-based distributed computing.
+```
+
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/leadership.svg"><img src="assets/light/leadership.svg" width="100%" alt="Leadership: Vice President of the Cybersecurity Club, Tech Team Member of the ACM Student Chapter, Event Manager of the MicDrop Club, all at MMCOE, Pune."></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/certifications.svg"><img src="assets/light/certifications.svg" width="100%" alt="Certifications: CompTIA A+ (pursuing), Microsoft Azure AZ-900 (in progress), Google IT Support Professional Certificate, Cisco Networking Essentials, NPTEL Data Structures and Algorithms."></picture></p>
