@@ -17,25 +17,23 @@
 
 ```mermaid
 timeline
-  title  System Architecture Evolution and Blueprint
-
-2024 : DDoS Detection System — Cybersecurity & Networking
-        : Real-time DDoS detector using Node.js and Google Cloud Run with live traffic logs.
-
-2024 : Sono Lumos Smart Cane — Applied AI & Embedded Systems
-        : AI-powered assistive cane using YOLOv8, EasyOCR, and Raspberry Pi with FastAPI.
-
-2025 : EduSense+ — Learning Analytics & Human-Centric AI
-        : Emotion-based learning tool tracking engagement and confusion in hybrid classrooms.
-
-2025 (Ongoing): TaskForge — AI-Driven Cyber Defense / Network Intelligence
-        : AI framework for network anomaly detection and automated cyber defense.
-
-2026 (Planned): Indian InSite — Socio-Analytical Platform / India-Centric Systems
-        : AI platform for public data analytics and governance insights.
-
-2026 (Planned): QuantaNet — Distributed Compute Systems
-        : Decentralized GPU/CPU sharing network for secure, token-based distributed computing.
+  title  Ghost Paradise
+  2024 : AEGIS — Adaptive Edge Guard & Ingress Sentinel
+        : Cybersecurity & Networking — real-time L3–L7 DDoS detection at the edge
+  2024 : AURA — Assistive Understanding & Ranging Assistant
+        : Applied AI & Embedded — offline-first multimodal assistive perception
+  2025 : MIRROR — Multimodal In-class Recognition of Retention & On-task Reasoning
+        : Learning Analytics & Human-Centric AI — privacy-first classroom affect analytics
+  2025 (ongoing) : ARGUS — Autonomous Reasoning Guard & Unified Sentinel
+        : AI-Driven Cyber Defense — agentic SOC running on the GHOST runtime
+  2026 (planned) : NETRA — National Evidence, Trends & Reasoning Atlas
+        : Socio-Analytical / India-Centric — multilingual district-level policy intelligence
+  2026 (planned) : HYDRA — Hybrid Yield Distribution & Resource Allocation
+        : Distributed Compute — verifiable, tokenized GPU/CPU mesh
+  2027 (horizon) : GHOST — Generative Hybrid Operating System Toolkit
+        : Agentic AI / AI OS — tool-graph runtime, sandboxed autonomy, eval harness
+  2027+ (horizon) : KINETIC · HELIX · COMPASS · AURORA · ORBIT · VEIL
+        : Embodied AI · Computational Biology · AI Safety · Climate · Space · Verifiable Privacy
 ```
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/leadership.svg"><img src="assets/light/leadership.svg" width="100%" alt="Leadership: Vice President of the Cybersecurity Club, Tech Team Member of the ACM Student Chapter, Event Manager of the MicDrop Club, all at MMCOE, Pune."></picture></p>
