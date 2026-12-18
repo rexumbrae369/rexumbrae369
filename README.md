@@ -17,7 +17,6 @@
 
 ```mermaid
 timeline
-  title  Ghost Paradise
   2024 : AEGIS — Adaptive Edge Guard & Ingress Sentinel
         : Cybersecurity & Networking — real-time L3–L7 DDoS detection at the edge
   2024 : AURA — Assistive Understanding & Ranging Assistant
