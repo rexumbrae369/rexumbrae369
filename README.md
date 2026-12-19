@@ -83,6 +83,7 @@ timeline
 <summary>About / text version</summary>
 
 <p align="center"><img src="assets/profile.svg" alt="Ghost King — rexumbrae369" width="45%"/></p>
+
 ### Ghost King, aka Pruthviraj Sabale
 *AI & Data Science · Cybersecurity · Infrastructure*
 
