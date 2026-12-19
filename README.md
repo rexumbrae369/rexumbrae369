@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=27&pause=1000&color=000000&width=435&lines=Righter+or+Writer;I+think%2C+therefore+I+exist;I+am+conscious%2C+therefore+I+am;The+only+thing+I+know+is+that+I+know+nothing;Doubt+is+the+origin+of+wisdom;I+have+an+opinion%2C+therefore+I+am;King+of+Ghost+Paradise)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=21&duration=5019&pause=1000&color=000000&center=true&vCenter=true&random=true&width=435&lines=Righter+or+Writer;I+think%2C+therefore+I+exist)](https://git.io/typing-svg)
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg"><img src="assets/light/hero.svg" width="100%" alt="Ghost King, aka Pruthviraj Sabale: AI and Data Science, Cybersecurity, Infrastructure. Third-year B.Tech student at MMCOE, Pune. Animated portrait decoding from ASCII into a photo, next to a typed whoami and about section."></picture></p>
 
