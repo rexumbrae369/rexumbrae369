@@ -83,7 +83,7 @@ timeline
 <summary>About / text version</summary>
 
 <p align="center">
-  <img src="assets/profile.svg" alt="Ghost King | rexumbrae369" width="80">
+  <img src="assets/profile.svg" alt="Ghost King | rexumbrae369" width="100">
 </p>
 
 ### Ghost King, aka Pruthviraj Sabale
