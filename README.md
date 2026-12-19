@@ -82,6 +82,8 @@ timeline
 <details>
 <summary>About / text version</summary>
 
+<img src="assets/profile.svg" alt="Ghost King — rexumbrae369" width="100%"/>
+
 ### Ghost King, aka Pruthviraj Sabale
 *AI & Data Science · Cybersecurity · Infrastructure*
 
@@ -182,5 +184,3 @@ const ghostKing = {
 <p align="center">
   <img src="https://raw.githubusercontent.com/PYTHON01100100/PYTHON01100100/main/assets/parade.webp" width="300px" alt="Parade"/>
 </p>
-
-<img src="assets/profile.svg" alt="Ghost King — rexumbrae369" width="100%"/>
