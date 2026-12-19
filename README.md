@@ -1,4 +1,8 @@
-<align="center" [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=27&pause=1000&color=F7120B&width=435&lines=I+think%2C+therefore+I+exist;This+is+Ghost+King)](https://git.io/typing-svg)>
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=27&pause=1000&color=F7120B&width=435&lines=I+think%2C+therefore+I+exist;This+is+Ghost+King" alt="Typing SVG" />
+  </a>
+</div>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg"><img src="assets/light/hero.svg" width="100%" alt="Ghost King, aka Pruthviraj Sabale: AI and Data Science, Cybersecurity, Infrastructure. Third-year B.Tech student at MMCOE, Pune. Animated portrait decoding from ASCII into a photo, next to a typed whoami and about section."></picture></p>
 
