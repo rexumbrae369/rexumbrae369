@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=27&pause=1000&color=F7120B&width=435&lines=I+think%2C+therefore+I+exist;This+is+Ghost+King" alt="Typing SVG" />
+    <img src="https://demolab.com" alt="Typing SVG" />
   </a>
 </div>
 
