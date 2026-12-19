@@ -181,6 +181,9 @@ const ghostKing = {
 </div>
 
 </details>
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=27&pause=1000&color=F7120B&width=435&lines=I+think%2C+therefore+I+exist;This+is+Ghost+King)](https://git.io/typing-svg)
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/PYTHON01100100/PYTHON01100100/main/assets/parade.webp" width="300px" alt="Parade"/>
 </p>
