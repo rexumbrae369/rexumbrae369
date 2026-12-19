@@ -186,4 +186,8 @@ const ghostKing = {
   <img src="https://raw.githubusercontent.com/PYTHON01100100/PYTHON01100100/main/assets/parade.webp" width="300px" alt="Parade"/>
 </p>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=21&duration=5019&pause=1000&color=000000&center=true&vCenter=true&random=true&width=435&lines=Righter+or+Writer;I+think%2C+therefore+I+exist)](https://git.io/typing-svg)
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=21&duration=5019&pause=1000&color=000000&center=true&vCenter=true&random=true&width=435&lines=Righter+or+Writer;I+think%2C+therefore+I+exist" alt="Typing SVG" />
+  </a>
+</p>
