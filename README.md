@@ -95,8 +95,6 @@ Third-year B.Tech student in AI & Data Science at MMCOE, Pune. I build things, b
 **Education:** B.Tech in Artificial Intelligence & Data Science, MMCOE (SPPU), Pune, 2024-2028 (currently 3rd year).
 
 <br>
-<br>
-<br>
 
 **Skills**
 - **Hardware:** server components, HDD, SSD, NIC, RAM, PSU, cabling
