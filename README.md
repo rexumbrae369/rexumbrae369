@@ -1,3 +1,5 @@
+<img draggable="false" src="assets/final.gif" alt="Bye">
+
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg"><img src="assets/light/hero.svg" width="100%" alt="Ghost King, aka Pruthviraj Sabale: AI and Data Science, Cybersecurity, Infrastructure. Third-year B.Tech student at MMCOE, Pune. Animated portrait decoding from ASCII into a photo, next to a typed whoami and about section."></picture></p>
 
 <p align="center"><img src="assets/img/chibi-hop.gif" width="440" alt="Five tiny chibi characters hopping in a wave"></p>
@@ -195,8 +197,6 @@ const ghostKing = {
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=21&duration=5019&pause=1000&color=000000&center=true&vCenter=true&random=true&width=435&lines=Righter+or+Writer;I+think%2C+therefore+I+exist" alt="Typing SVG" />
   </p>
-
-<img draggable="false" src="assets/final.gif" alt="Bye">
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=21&duration=5019&pause=1000&color=000000&center=true&vCenter=true&random=true&width=435&lines=Bye+Bye+!;Sayonara" alt="Typing SVG" />
