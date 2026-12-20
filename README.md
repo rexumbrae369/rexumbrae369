@@ -88,7 +88,7 @@ timeline
   ### Ghost King, aka Pruthviraj Sabale
 *AI & Data Science · Cybersecurity · Infrastructure*
 
- &nbsp;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022; 
+ &nbsp;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022;&#10022; 
  
 Third-year B.Tech student in AI & Data Science at MMCOE, Pune. I build things, break things to understand them, and lead people while doing it. VP of the Cybersecurity Club, ACM Tech Team member and Event Manager. Looking for opportunities where infrastructure, security and smart systems meet.
 
