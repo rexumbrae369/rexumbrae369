@@ -197,6 +197,5 @@ const ghostKing = {
   </p>
 
 <p align="center">
-  <img draggable="false" src="assets/final.gif" alt="Bye">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=21&duration=5019&pause=1000&color=000000&center=true&vCenter=true&random=true&width=435&lines=Bye+Bye+!;Sayonara" alt="Typing SVG" />
   </p>
