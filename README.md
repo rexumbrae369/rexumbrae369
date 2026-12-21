@@ -43,6 +43,11 @@ timeline
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/mission.svg"><img src="assets/light/mission.svg" width="100%" alt="Mission: I turn curiosity into code. Curiosity in. Code out. Smiles everywhere."></picture></p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="I build AI agents and the tools around them. Agents, evals, MCP servers, data, voice, apps." src="assets/header-light.svg" width="100%">
+</picture>
+
 <img src="assets/chart.svg" alt="Ghost King — rexumbrae369" width="100%"/>
 <p align="center"><sub>The Dream Chart</sub></p>
 
