@@ -132,10 +132,10 @@ Third-year B.Tech student in AI & Data Science at MMCOE, Pune. I build things, b
 
 ☕ [Buy me a coffee](https://buymeacoffee.com/ghostking)
 
-<picture>
+<!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <img alt="I build AI agents and the tools around them. Agents, evals, MCP servers, data, voice, apps." src="assets/header-light.svg" width="100%">
-</picture>
+</picture> -->
 
 ### About Me
 
