@@ -201,7 +201,10 @@ const ghostKing = {
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=21&duration=5019&pause=1000&color=000000&center=true&vCenter=true&random=true&width=435&lines=Righter+or+Writer;I+think%2C+therefore+I+exist" alt="Typing SVG" />
   </p>
 
+
 <img src="./assets/bye.gif" width="100%" height="56%">
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=21&duration=5019&pause=1000&color=000000&center=true&vCenter=true&random=true&width=435&lines=Bye+Bye+Guys+👋" alt="Typing SVG" />
-  </p>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=21&duration=3000&pause=1000&color=000000&center=true&vCenter=true&random=false&width=600&lines=Bye+Bye+Guys;再见，大家;अलविदा+दोस्तों;Adiós%2C+chicos;وداعاً+يا+أصدقاء;Au+revoir+les+amis;বিদায়+বন্ধুরা;Tchau%2C+pessoal;Пока%2C+ребята;じゃあね、みんな"
+       alt="Bye Bye Guys in 10 major languages" />
+</p>
